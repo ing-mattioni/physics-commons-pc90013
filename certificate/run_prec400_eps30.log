@@ -1,0 +1,11 @@
+pattern: 25 positive entries, 8 free parameters, precision 400 bits
+exact polynomials: 14731 terms in F (136 s)
+  Newton 0: max |F| = 5.29e-115
+1. Krawczyk: max |K(X) - centre| <= 1.107e-53, box radius 1e-30: PASS
+2. pattern entries > 0: PASS; smallest slack(u_new) = 0.004435
+3. multipliers of the 145 zero entries > 0: PASS; smallest [0.0467699421711585091242847 +/- 6.25e-26] at slack(y4)
+   cross-check of the two derivative codes on the pattern: max |lam.dG/dP - nu| <= 6.16e-26
+4. 7 x 7 minor of G_theta nonsingular: PASS; lam.G''[t, t] = [-11.637162367348148712 +/- 6.79e-19] < 0: PASS
+r* = 11.25687364080741017122441472002067130893959360894072922647928482693967 +/- 1e-30
+5. max |exact tableau - proposer/submission/example_submission.json| <= 1.507e-11
+CERTIFICATE: PASS (209 s)
